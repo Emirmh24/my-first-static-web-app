@@ -1,8 +1,14 @@
 import React from 'react';
+import Mensaje from './mensaje';
+ 
 
 function App() {
-  const value = 'World';
-  return <div>Hello {value}</div>;
+  
+  return (
+    <div>
+      <Mensaje/>
+    </div>
+  )
 }
 
 export default App;
